@@ -1,0 +1,9 @@
+streamlit==1.69.0
+crewai[google-genai]==1.15.54
+google-genai==1.65.0
+requests[socks]==2.34.2
+pydantic==2.14.4
+pandas==3.1.2
+altair==6.4.0
+pymongo==4.20.3
+httpx[socks]==0.28.1
